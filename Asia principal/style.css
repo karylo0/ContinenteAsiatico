@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #f5f5f5;
+}
+
+/* Encabezado */
+.header {
+  background: #495E6D;
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+}
+
+.header h1 {
+  font-family: 'Lobster', cursive;
+  font-size: 70px;
+  margin: 0;
+}
+
+/* Contenedor principal con grid */
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Estilo para cada caja */
+.caja {
+  background: #F29C50;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Títulos */
+.titulo {
+  text-align: center;
+  font-family: 'Lobster', cursive;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+/* Contenido */
+.contenido {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  text-align: justify;
+  padding: 19px;
+  border: 2px solid #FFD995;
+  border-radius: 10px;
+  background: #ffd995;
+}
+
+/* Botón */
+button {
+  display: block;
+  margin: 40px auto;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  background-color: #243840;
+  color: whitesmoke;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+button:hover {
+  background-color: #2ca30a;
+}
